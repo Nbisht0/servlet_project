@@ -1,0 +1,102 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #6dd5ed, #2193b0);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+
+.welcome-container {
+    padding: 40px;
+}
+
+.welcome-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 50%;
+    margin: 0 auto 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.welcome-card h1 {
+    color: #2193b0;
+}
+
+.success-text {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.logout-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #6c63ff;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #5146d1;
+}
+
+/* About section */
+.about-section {
+    margin: 40px auto;
+    max-width: 700px;
+    text-align: center;
+}
+
+/* Gallery */
+.gallery-section {
+    margin: 40px auto;
+    max-width: 900px;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.gallery img {
+    width: 250px;
+    height: 160px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Event Interest Form */
+.interest-form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 40px auto;
+    width: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.interest-form select, 
+.interest-form button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.interest-form button {
+    background: #2193b0;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.interest-form button:hover {
+    background: #17687a;
+}
